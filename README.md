@@ -39,6 +39,12 @@ The dataset consists of 10 experimental observations obtained from published res
 - Residual diagnostics
 - Leave-one-out cross-validation (LOOCV)
 
+## Correlation Analysis
+
+![Pearson correlation matrix](correlation_matrix.png)
+
+Pearson correlation matrix showing the relationships between sputtering process parameters and TiN thin-film properties.
+
 ## Physics-Informed Modeling
 
 A derived variable representing the deviation from ideal TiN stoichiometry was introduced:
@@ -50,6 +56,10 @@ This feature improved the linear representation of the composition–resistivity
 An indirect prediction framework was developed:
 
 **Nitrogen flow → N:Ti atomic ratio → Stoichiometric deviation → Electrical resistivity**
+
+![Physics-informed feature engineering](feature_engineering.png)
+
+Relationship between log-transformed electrical resistivity, N:Ti atomic ratio and stoichiometric deviation.
 
 ## Key Results
 
@@ -63,6 +73,12 @@ An indirect prediction framework was developed:
 - Nitrogen flow was the dominant predictor of film composition.
 - Stoichiometric deviation exhibited a strong correlation with log-transformed electrical resistivity (r = 0.939).
 - The indirect resistivity model reduced cross-validated RMSE by 42.3% compared with direct multiple linear regression.
+
+### Predictive Performance
+
+![Experimental versus predicted values](predictive_performance.png)
+
+Comparison of in-sample fitted values and leave-one-out cross-validation predictions for the three selected models.
 
 ## Limitations
 
